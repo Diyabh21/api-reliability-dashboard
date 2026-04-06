@@ -56,60 +56,9 @@ On first load, the app automatically runs health checks on all 4 default APIs an
 | **SLOW** | HTTP 2xx **and** 500ms ≤ latency < 2000ms                  |
 | **DOWN** | Non-2xx, network failure, timeout, **or** latency ≥ 2000ms |
 
----
-
-## ☁️ Deploy to Vercel (Recommended)
-
-```bash
-# 1. Install Vercel CLI globally
-npm install -g vercel
-
-# 2. From the project root, run:
-vercel
-
-# Follow the prompts:
-# - Link to an existing project? → No
-# - Project name → api-reliability-dashboard (or any name)
-# - Directory → ./  (press Enter)
-# - Override build settings? → No
-
-# 3. Done! Vercel gives you a live URL like:
-# https://api-reliability-dashboard-xxxx.vercel.app
-```
-
-> ⚠️ **Note on persistence**: The in-memory store resets on each serverless function cold start on Vercel. Services you add will persist within a session but may reset. For production, swap the store with a database (e.g. Vercel KV or PlanetScale).
 
 ---
-
-## ☁️ Deploy to Railway / Render (Long-running server)
-
-These platforms keep Node.js running so in-memory data survives between requests.
-
-### Railway
-
-```bash
-# 1. Push to GitHub first
-git init && git add . && git commit -m "init"
-gh repo create api-dashboard --public --push
-
-# 2. Go to https://railway.app → New Project → Deploy from GitHub
-# 3. Select your repo
-# 4. Railway auto-detects Next.js → no config needed
-# 5. Click Deploy → get a live URL
-```
-
-### Render
-
-```bash
-# 1. Push to GitHub (same as above)
-# 2. Go to https://render.com → New → Web Service
-# 3. Connect your GitHub repo
-# 4. Build Command: npm install && npm run build
-# 5. Start Command: npm start
-# 6. Click Create Web Service
-```
-
----
+## 📁 Vercel Link : https://api-dashboard-hazel.vercel.app/
 
 ## 📁 Project Structure
 
