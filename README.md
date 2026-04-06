@@ -60,6 +60,8 @@ On first load, the app automatically runs health checks on all 4 default APIs an
 ---
 ## 📁 Vercel Link : https://api-dashboard-hazel.vercel.app/
 
+https://github.com/user-attachments/assets/db9215cb-68bd-4931-9036-cf70c258cbe5
+
 ## 📁 Project Structure
 
 ```
