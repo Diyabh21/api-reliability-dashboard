@@ -1,0 +1,73 @@
+:root {
+  --bg: #080b10;
+  --bg-card: #0e1320;
+  --bg-card-hover: #131929;
+  --border: #1e2d45;
+  --border-bright: #2a3f5f;
+  --text: #c8d8f0;
+  --text-dim: #5a7090;
+  --text-bright: #e8f0ff;
+  --accent: #3b82f6;
+  --accent-dim: #1d3f78;
+
+  --up: #10d96e;
+  --up-bg: #0a2318;
+  --up-glow: rgba(16, 217, 110, 0.25);
+
+  --slow: #f5a623;
+  --slow-bg: #221800;
+  --slow-glow: rgba(245, 166, 35, 0.25);
+
+  --down: #f03e3e;
+  --down-bg: #200a0a;
+  --down-glow: rgba(240, 62, 62, 0.25);
+
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+  --font-display: "Syne", sans-serif;
+  --radius: 4px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.6;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(59, 130, 246, 0.08), transparent),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 39px,
+      rgba(30, 45, 69, 0.2) 39px,
+      rgba(30, 45, 69, 0.2) 40px
+    );
+}
+
+button {
+  font-family: var(--font-mono);
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+input {
+  font-family: var(--font-mono);
+  outline: none;
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 3px; }
